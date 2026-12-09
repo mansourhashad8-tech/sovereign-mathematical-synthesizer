@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "live_probe": false,
-  "checked_at": "2026-12-08T18:33:50Z",
+  "checked_at": "2026-12-09T04:49:59Z",
   "engine": "sovereign-synthesizer",
   "version": "2.0.0",
   "network": "fuel-devnet",
-  "settled_count": 283,
+  "settled_count": 287,
   "beneficiary": "0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47"
 }
