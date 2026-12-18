@@ -1,9 +1,9 @@
 {
-  "generated_at": 1797571719.5720034,
-  "generated_at_iso": "2026-12-18T05:28:39Z",
+  "generated_at": 1797598307.6014588,
+  "generated_at_iso": "2026-12-18T12:51:47Z",
   "source": "github-actions",
   "live_probe": false,
-  "settled_count": 311,
+  "settled_count": 315,
   "verified_now_count": 4,
   "unverified_count": 0,
   "total_results": 4,
@@ -12,11 +12,11 @@
   "fuel_ledger": {
     "0x08c515c0758c539cb30b0c79a7c94b777ad7c2c177a9d86e8e2ddef9c170caf8": {
       "status": "executed",
-      "tx_id": "0x0697bc5929656b9a61dccf7fa400b278b8dd90ed9e35f3371c925f44f5b63e79",
+      "tx_id": "0x71b76b5961c46e391df2aec34bce0762070a7958709705756c549fc2f2e1941a",
       "block_height": "2",
-      "block_id": "0x15d3d5ef8bad87a6435f9c0133f0efb7676e56ff8569a72598bbf51d175fc52c",
+      "block_id": "0x14e324afe4541e9d2ae8aeaa17c35873f2d34585d6edd9925261d64b60d27f10",
       "included": true,
-      "contract_id": "0x259fc97299303e0ffa4dd14e406f067099127aa25d642f54a3fc271a2f6fb1ff",
+      "contract_id": "0x6d1faf45445ced1ff630bda64ca83bcdbbd19dffa985be6f4a966c196fd9a962",
       "network": "fuel-devnet",
       "beneficiary": "0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47",
       "delta": 370835144,
@@ -24,17 +24,17 @@
       "delivered": 370835144,
       "gas_used": 90076,
       "gas_paid_by": "genesis-supply",
-      "explorer_url": "/fuel/tx/0x0697bc5929656b9a61dccf7fa400b278b8dd90ed9e35f3371c925f44f5b63e79",
+      "explorer_url": "/fuel/tx/0x71b76b5961c46e391df2aec34bce0762070a7958709705756c549fc2f2e1941a",
       "reason": "",
       "paid": true
     },
     "0x7da13e5b7b7521427b343cfee4405be941dacf9e8435293df87cd1c4599a8c21": {
       "status": "executed",
-      "tx_id": "0x1d4698c6d5595b3906a166b349bb61084972e9053912575b9f6235674fcad401",
+      "tx_id": "0xf016649578af5f1b6ef21b90f4de2b469e2ba771eab07ed006a60a2b54cec83d",
       "block_height": "3",
-      "block_id": "0xc276caa17c6f9fae375b912099363781b11ee6f8cfec733d9df35c92bcbdb8d9",
+      "block_id": "0x7bfe955cf38fe7c8da6439bbbe32739cfc6f291f8295f4fb058f535ed07e5acc",
       "included": true,
-      "contract_id": "0x259fc97299303e0ffa4dd14e406f067099127aa25d642f54a3fc271a2f6fb1ff",
+      "contract_id": "0x6d1faf45445ced1ff630bda64ca83bcdbbd19dffa985be6f4a966c196fd9a962",
       "network": "fuel-devnet",
       "beneficiary": "0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47",
       "delta": 1781251740,
@@ -42,17 +42,17 @@
       "delivered": 2152086884,
       "gas_used": 86094,
       "gas_paid_by": "genesis-supply",
-      "explorer_url": "/fuel/tx/0x1d4698c6d5595b3906a166b349bb61084972e9053912575b9f6235674fcad401",
+      "explorer_url": "/fuel/tx/0xf016649578af5f1b6ef21b90f4de2b469e2ba771eab07ed006a60a2b54cec83d",
       "reason": "",
       "paid": true
     },
     "0x859f1921c116069718b0994a76cd11ffdadf1fda6d358e654c87cc4acd3cf2cd": {
       "status": "executed",
-      "tx_id": "0xaa2917a2e2a957486f1c602308677b4d84cab0459fb5e113b33f33928659229a",
+      "tx_id": "0x3095e193113567c2754f800e720c4e1c2ae4e415614361dde13259fd76a99713",
       "block_height": "4",
-      "block_id": "0xe78ce29e15622b9eccc45a16c95fea21d7425bc35500a0eaff35be2624a1669b",
+      "block_id": "0xc51a2bfaedeb282301d61dbf7e211b501275130d294258279d46aa3a1556e938",
       "included": true,
-      "contract_id": "0x259fc97299303e0ffa4dd14e406f067099127aa25d642f54a3fc271a2f6fb1ff",
+      "contract_id": "0x6d1faf45445ced1ff630bda64ca83bcdbbd19dffa985be6f4a966c196fd9a962",
       "network": "fuel-devnet",
       "beneficiary": "0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47",
       "delta": 182814285,
@@ -60,17 +60,17 @@
       "delivered": 2334901169,
       "gas_used": 86094,
       "gas_paid_by": "genesis-supply",
-      "explorer_url": "/fuel/tx/0xaa2917a2e2a957486f1c602308677b4d84cab0459fb5e113b33f33928659229a",
+      "explorer_url": "/fuel/tx/0x3095e193113567c2754f800e720c4e1c2ae4e415614361dde13259fd76a99713",
       "reason": "",
       "paid": true
     },
     "0x6da165441b697cdd3f4005aef92ed8e02244c55d1dcc6371bc1430d443b0c102": {
       "status": "executed",
-      "tx_id": "0x0b97e9288875943fe7c55c31209584f30d3e71f57334b0c4f88b06ed4d640ebe",
+      "tx_id": "0x9ff5e944439597a6288c64d115be3fa6ff3555a3682f1d864e62bfc27f113bdc",
       "block_height": "5",
-      "block_id": "0x6704759f0a3ae36b403726a47d92a6bef7b912b5955bc48e288abc215da1e007",
+      "block_id": "0x3723336990e51136d8e1bb8a7f124919db843b527a210e53cd6ce70133a62a93",
       "included": true,
-      "contract_id": "0x259fc97299303e0ffa4dd14e406f067099127aa25d642f54a3fc271a2f6fb1ff",
+      "contract_id": "0x6d1faf45445ced1ff630bda64ca83bcdbbd19dffa985be6f4a966c196fd9a962",
       "network": "fuel-devnet",
       "beneficiary": "0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47",
       "delta": 23071,
@@ -78,12 +78,147 @@
       "delivered": 2334924240,
       "gas_used": 86094,
       "gas_paid_by": "genesis-supply",
-      "explorer_url": "/fuel/tx/0x0b97e9288875943fe7c55c31209584f30d3e71f57334b0c4f88b06ed4d640ebe",
+      "explorer_url": "/fuel/tx/0x9ff5e944439597a6288c64d115be3fa6ff3555a3682f1d864e62bfc27f113bdc",
       "reason": "",
       "paid": true
     }
   },
   "results": [
+    {
+      "intent": "اريد توفير سيولة في مجمع جديد والحصول على مكافآت فورية بدون مفتاح",
+      "intent_id": "dd3369a2a68cd328",
+      "proven": true,
+      "certificate": "SAT[z3+cvc5] N=6.00 net=0.023071 >= 0.010000; gas_sponsor=native; custody=false; user_key=false; atomic=true; cvc5=sat",
+      "solver": "z3+cvc5",
+      "path_id": "ae7c57882df5c461",
+      "steps": 4,
+      "net_profit_usd": 0.023071,
+      "primitives": [
+        "aave/aave-v3-core#aave-v3-core",
+        "balancer/balancer-v2-monorepo#balancer-v2-monorepo",
+        "langchain-ai/langgraph#langgraph",
+        "pimlico-io/erc20-paymaster#erc20-paymaster"
+      ],
+      "status": "executed",
+      "network": "fuel-devnet",
+      "tx_hash": "0x9ff5e944439597a6288c64d115be3fa6ff3555a3682f1d864e62bfc27f113bdc",
+      "block_number": 5,
+      "gas_paid_by": "genesis-supply",
+      "gas_cost_wei": 0,
+      "delivered": 0.023071,
+      "value_transferred": true,
+      "explorer_url": "/fuel/tx/0x9ff5e944439597a6288c64d115be3fa6ff3555a3682f1d864e62bfc27f113bdc",
+      "equations": [
+        "NetProfit = N · Σ(y_i − f_i) − gas ,  gas ≤ احتياطي الغاز الداخلي",
+        "∃ (N, y_i, f_i) ∈ Bands : N·Σ(y_i - f_i) - gas ≥ 0.010000 ∧ gas_source ∈ {native, deposit, reinvest, flash, token} ∧ ¬Custody ∧ ¬UserKey ∧ Atomic → pays 0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47 in USDC",
+        "y_0 ∈ [0.000781, 0.001172]  −  f_0 ∈ [0.000146, 0.000220]",
+        "y_1 ∈ [0.001562, 0.002344]  −  f_1 ∈ [0.000146, 0.000220]"
+      ],
+      "narrative_ar": "النية: اريد توفير سيولة في مجمع جديد والحصول على مكافآت فورية بدون مفتاح\nالتحليل الصوري: الهدف=provide_liquidity، الأصل=USDC، الهدف الكمي=0.0، الحد الأدنى للربح الصافي=0.01.\nاخترع النظام المسار من المشاريع: aave/aave-v3-core، balancer/balancer-v2-monorepo، langchain-ai/langgraph، pimlico-io/erc20-paymaster.\nالمسار الذري: 1) flash_mint:aave-v3-core؛ 2) liquidity:balancer-v2-monorepo؛ 3) solver:langgraph؛ 4) paymaster:erc20-paymaster.\nوُلّد برهان رياضي جديد في الطلب نفسه: صافي الربح المُثبت = 0.023071 USDC لصالح العنوان المقفل 0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47. الرقم أعلاه تقدير اقتصادي بالأصل USDC، أما ما وصل فعلاً فهو وحدات على سجل Fuel الذي يشغّله المحرّك. نُفّذ المسار الذري فعلياً على شبكة Fuel (SwayVM) في الكتلة 5: 0x9ff5e944439597a6288c64d115be3fa6ff3555a3682f1d864e62bfc27f113bdc. الغاز استهلك 0 وحدة دفعها genesis-supply (سلسلة يملكها المحرّك بسعر غاز صفر)، وزاد رصيد المستفيد في سجل العقد بمقدار 0.023071 وحدة، وهو مطابق للربح الصافي المُثبت.\nمصفوفة المسارات (9 مساراً في 7 عائلة، نُفّذت بالتوازي في 791 مللي ثانية):\n- التسوية على سجل Fuel الذي يملكه المحرّك [blockchain]: أوصلت 0.023071\n- سلّم الرعاة على EVM (paymaster/bundler) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- تنفيذ مُبرهن على fork محلي (EVM حقيقي) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- برامج الحوافز: قياس ما هو قابل للمطالبة فعلاً الآن [incentive]: لم تُوصل (incentives_measured;claimable=2;human_gated=8)\n- مسارات مُخترعة في الطلب نفسه من مسح المكونات الحية [invented]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- المسار الحسابي: حلّ سقف السوق المادي بالبرهان [computational]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- توليد الأصول: ما يمكن سكه/رهنه من رصيد مملوك فعلاً [asset]: لم تُوصل (asset_venues_need_capital;funded_networks=0;held=0)\n- واجهات مدفوعة بالنتيجة: قراءة ما دُفع فعلاً [api]: لم تُوصل (paid_endpoint_sales=0;earned=0.000000)\n- خالق المُخرَج: إنتاج المُخرَج المطلوب وقياسه وتوثيقه على السجل [creator]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\nالمسار الذي أوصل القيمة فعلاً: التسوية على سجل Fuel الذي يملكه المحرّك (fuel-devnet) بمقدار 0.023071.\nزمن القرار الكلي: 854.5 مللي ثانية، المرشحون المبرهن عليهم: 4، المكونات الحية: 3.",
+      "settled_at": 1797598306.568535,
+      "verified_now": true
+    },
+    {
+      "intent": "اريد ربح 50 دولار من فرص المراجحة الذرية بدون راس مال",
+      "intent_id": "53f835e131ab8f58",
+      "proven": true,
+      "certificate": "SAT[z3+cvc5] N=102401.00 net=182.814285 >= 50.000000; gas_sponsor=native; custody=false; user_key=false; atomic=true; cvc5=sat",
+      "solver": "z3+cvc5",
+      "path_id": "bc88b2fda5b42ec0",
+      "steps": 3,
+      "net_profit_usd": 182.814285,
+      "primitives": [
+        "PegasusVolunteerFree/EVM-Flashloan-Arbitrage-Runner#EVM-Flashloan-Arbitrage-Runner",
+        "hummingbot/hummingbot#hummingbot",
+        "eth-infinitism/account-abstraction#account-abstraction"
+      ],
+      "status": "executed",
+      "network": "fuel-devnet",
+      "tx_hash": "0x3095e193113567c2754f800e720c4e1c2ae4e415614361dde13259fd76a99713",
+      "block_number": 4,
+      "gas_paid_by": "genesis-supply",
+      "gas_cost_wei": 0,
+      "delivered": 182.814285,
+      "value_transferred": true,
+      "explorer_url": "/fuel/tx/0x3095e193113567c2754f800e720c4e1c2ae4e415614361dde13259fd76a99713",
+      "equations": [
+        "NetProfit = N · Σ(y_i − f_i) − gas ,  gas ≤ احتياطي الغاز الداخلي",
+        "∃ (N, y_i, f_i) ∈ Bands : N·Σ(y_i - f_i) - gas ≥ 50.000000 ∧ gas_source ∈ {native, deposit, reinvest, flash, token} ∧ ¬Custody ∧ ¬UserKey ∧ Atomic → pays 0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47 in USDC",
+        "y_0 ∈ [0.001172, 0.001758]  −  f_0 ∈ [0.000098, 0.000146]",
+        "y_1 ∈ [0.000391, 0.000586]  −  f_1 ∈ [0.000037, 0.000055]"
+      ],
+      "narrative_ar": "النية: اريد ربح 50 دولار من فرص المراجحة الذرية بدون راس مال\nالتحليل الصوري: الهدف=earn، الأصل=USDC، الهدف الكمي=50.0، الحد الأدنى للربح الصافي=50.0.\nاخترع النظام المسار من المشاريع: PegasusVolunteerFree/EVM-Flashloan-Arbitrage-Runner، hummingbot/hummingbot، eth-infinitism/account-abstraction.\nالمسار الذري: 1) flash_loan:EVM-Flashloan-Arbitrage-Runner؛ 2) market_making:hummingbot؛ 3) paymaster:account-abstraction.\nوُلّد برهان رياضي جديد في الطلب نفسه: صافي الربح المُثبت = 182.814285 USDC لصالح العنوان المقفل 0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47. الرقم أعلاه تقدير اقتصادي بالأصل USDC، أما ما وصل فعلاً فهو وحدات على سجل Fuel الذي يشغّله المحرّك. نُفّذ المسار الذري فعلياً على شبكة Fuel (SwayVM) في الكتلة 4: 0x3095e193113567c2754f800e720c4e1c2ae4e415614361dde13259fd76a99713. الغاز استهلك 0 وحدة دفعها genesis-supply (سلسلة يملكها المحرّك بسعر غاز صفر)، وزاد رصيد المستفيد في سجل العقد بمقدار 182.814285 وحدة، وهو مطابق للربح الصافي المُثبت.\nمصفوفة المسارات (9 مساراً في 7 عائلة، نُفّذت بالتوازي في 769 مللي ثانية):\n- التسوية على سجل Fuel الذي يملكه المحرّك [blockchain]: أوصلت 182.814285\n- سلّم الرعاة على EVM (paymaster/bundler) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- تنفيذ مُبرهن على fork محلي (EVM حقيقي) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- برامج الحوافز: قياس ما هو قابل للمطالبة فعلاً الآن [incentive]: لم تُوصل (incentives_measured;claimable=2;human_gated=8)\n- مسارات مُخترعة في الطلب نفسه من مسح المكونات الحية [invented]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- المسار الحسابي: حلّ سقف السوق المادي بالبرهان [computational]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- توليد الأصول: ما يمكن سكه/رهنه من رصيد مملوك فعلاً [asset]: لم تُوصل (asset_venues_need_capital;funded_networks=0;held=0)\n- واجهات مدفوعة بالنتيجة: قراءة ما دُفع فعلاً [api]: لم تُوصل (paid_endpoint_sales=0;earned=0.000000)\n- خالق المُخرَج: إنتاج المُخرَج المطلوب وقياسه وتوثيقه على السجل [creator]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\nالمسار الذي أوصل القيمة فعلاً: التسوية على سجل Fuel الذي يملكه المحرّك (fuel-devnet) بمقدار 182.814285.\nزمن القرار الكلي: 805.8 مللي ثانية، المرشحون المبرهن عليهم: 4، المكونات الحية: 3.",
+      "settled_at": 1797598305.762154,
+      "verified_now": true
+    },
+    {
+      "intent": "اريد ربح 1000 دولار من سوق الماركت ميكينج بدون مفتاح",
+      "intent_id": "c3b739fb4fc40a55",
+      "proven": true,
+      "certificate": "SAT[z3+cvc5] N=1024001.00 net=1781.251740 >= 1000.000000; gas_sponsor=native; custody=false; user_key=false; atomic=true; cvc5=sat",
+      "solver": "z3+cvc5",
+      "path_id": "d7d9a88c8b0fdc85",
+      "steps": 4,
+      "net_profit_usd": 1781.25174,
+      "primitives": [
+        "Uniswap/v3-core#v3-core",
+        "elizaOS/eliza#eliza",
+        "hummingbot/hummingbot#hummingbot",
+        "rpc://public.pimlico.io/v2/84532/rpc#base-sepolia:entrypoints"
+      ],
+      "status": "executed",
+      "network": "fuel-devnet",
+      "tx_hash": "0xf016649578af5f1b6ef21b90f4de2b469e2ba771eab07ed006a60a2b54cec83d",
+      "block_number": 3,
+      "gas_paid_by": "genesis-supply",
+      "gas_cost_wei": 0,
+      "delivered": 1781.25174,
+      "value_transferred": true,
+      "explorer_url": "/fuel/tx/0xf016649578af5f1b6ef21b90f4de2b469e2ba771eab07ed006a60a2b54cec83d",
+      "equations": [
+        "NetProfit = N · Σ(y_i − f_i) − gas ,  gas ≤ احتياطي الغاز الداخلي",
+        "∃ (N, y_i, f_i) ∈ Bands : N·Σ(y_i - f_i) - gas ≥ 1000.000000 ∧ gas_source ∈ {native, deposit, reinvest, flash, token} ∧ ¬Custody ∧ ¬UserKey ∧ Atomic → pays 0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47 in USDC",
+        "y_0 ∈ [0.000586, 0.000879]  −  f_0 ∈ [0.000073, 0.000110]",
+        "y_1 ∈ [0.000781, 0.001172]  −  f_1 ∈ [0.000195, 0.000293]"
+      ],
+      "narrative_ar": "النية: اريد ربح 1000 دولار من سوق الماركت ميكينج بدون مفتاح\nالتحليل الصوري: الهدف=provide_liquidity، الأصل=USDC، الهدف الكمي=1000.0، الحد الأدنى للربح الصافي=1000.0.\nاخترع النظام المسار من المشاريع: Uniswap/v3-core، elizaOS/eliza، hummingbot/hummingbot، rpc://public.pimlico.io/v2/84532/rpc.\nالمسار الذري: 1) flash_mint:v3-core؛ 2) solver:eliza؛ 3) market_making:hummingbot؛ 4) paymaster:base-sepolia:entrypoints.\nوُلّد برهان رياضي جديد في الطلب نفسه: صافي الربح المُثبت = 1781.251740 USDC لصالح العنوان المقفل 0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47. الرقم أعلاه تقدير اقتصادي بالأصل USDC، أما ما وصل فعلاً فهو وحدات على سجل Fuel الذي يشغّله المحرّك. نُفّذ المسار الذري فعلياً على شبكة Fuel (SwayVM) في الكتلة 3: 0xf016649578af5f1b6ef21b90f4de2b469e2ba771eab07ed006a60a2b54cec83d. الغاز استهلك 0 وحدة دفعها genesis-supply (سلسلة يملكها المحرّك بسعر غاز صفر)، وزاد رصيد المستفيد في سجل العقد بمقدار 1781.25174 وحدة، وهو مطابق للربح الصافي المُثبت.\nمصفوفة المسارات (9 مساراً في 7 عائلة، نُفّذت بالتوازي في 1110 مللي ثانية):\n- التسوية على سجل Fuel الذي يملكه المحرّك [blockchain]: أوصلت 1781.251740\n- سلّم الرعاة على EVM (paymaster/bundler) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- تنفيذ مُبرهن على fork محلي (EVM حقيقي) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- برامج الحوافز: قياس ما هو قابل للمطالبة فعلاً الآن [incentive]: لم تُوصل (incentives_measured;claimable=2;human_gated=8)\n- مسارات مُخترعة في الطلب نفسه من مسح المكونات الحية [invented]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- المسار الحسابي: حلّ سقف السوق المادي بالبرهان [computational]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- توليد الأصول: ما يمكن سكه/رهنه من رصيد مملوك فعلاً [asset]: لم تُوصل (asset_venues_need_capital;funded_networks=0;held=0)\n- واجهات مدفوعة بالنتيجة: قراءة ما دُفع فعلاً [api]: لم تُوصل (paid_endpoint_sales=0;earned=0.000000)\n- خالق المُخرَج: إنتاج المُخرَج المطلوب وقياسه وتوثيقه على السجل [creator]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\nالمسار الذي أوصل القيمة فعلاً: التسوية على سجل Fuel الذي يملكه المحرّك (fuel-devnet) بمقدار 1781.251740.\nزمن القرار الكلي: 1158.8 مللي ثانية، المرشحون المبرهن عليهم: 4، المكونات الحية: 3.",
+      "settled_at": 1797598304.6027956,
+      "verified_now": true
+    },
+    {
+      "intent": "اريد ربح 100 دولار من سوق السيولة بدون مفتاح وبدون راس مال",
+      "intent_id": "8ef31d5a404a9ff3",
+      "proven": true,
+      "certificate": "SAT[z3+cvc5] N=136534.00 net=370.835144 >= 100.000000; gas_sponsor=native; custody=false; user_key=false; atomic=true; cvc5=sat",
+      "solver": "z3+cvc5",
+      "path_id": "e1cadb2d6d4f0c94",
+      "steps": 4,
+      "net_profit_usd": 370.835144,
+      "primitives": [
+        "aave/aave-v3-core#aave-v3-core",
+        "hummingbot/hummingbot#hummingbot",
+        "langchain-ai/langgraph#langgraph",
+        "eth-infinitism/account-abstraction#account-abstraction"
+      ],
+      "status": "executed",
+      "network": "fuel-devnet",
+      "tx_hash": "0x71b76b5961c46e391df2aec34bce0762070a7958709705756c549fc2f2e1941a",
+      "block_number": 2,
+      "gas_paid_by": "genesis-supply",
+      "gas_cost_wei": 0,
+      "delivered": 370.835144,
+      "value_transferred": true,
+      "explorer_url": "/fuel/tx/0x71b76b5961c46e391df2aec34bce0762070a7958709705756c549fc2f2e1941a",
+      "equations": [
+        "NetProfit = N · Σ(y_i − f_i) − gas ,  gas ≤ احتياطي الغاز الداخلي",
+        "∃ (N, y_i, f_i) ∈ Bands : N·Σ(y_i - f_i) - gas ≥ 100.000000 ∧ gas_source ∈ {native, deposit, reinvest, flash, token} ∧ ¬Custody ∧ ¬UserKey ∧ Atomic → pays 0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47 in USDC",
+        "y_0 ∈ [0.000781, 0.001172]  −  f_0 ∈ [0.000195, 0.000293]",
+        "y_1 ∈ [0.000586, 0.000879]  −  f_1 ∈ [0.000073, 0.000110]"
+      ],
+      "narrative_ar": "النية: اريد ربح 100 دولار من سوق السيولة بدون مفتاح وبدون راس مال\nالتحليل الصوري: الهدف=provide_liquidity، الأصل=USDC، الهدف الكمي=100.0، الحد الأدنى للربح الصافي=100.0.\nاخترع النظام المسار من المشاريع: aave/aave-v3-core، hummingbot/hummingbot، langchain-ai/langgraph، eth-infinitism/account-abstraction.\nالمسار الذري: 1) flash_loan:aave-v3-core؛ 2) market_making:hummingbot؛ 3) solver:langgraph؛ 4) paymaster:account-abstraction.\nوُلّد برهان رياضي جديد في الطلب نفسه: صافي الربح المُثبت = 370.835144 USDC لصالح العنوان المقفل 0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47. الرقم أعلاه تقدير اقتصادي بالأصل USDC، أما ما وصل فعلاً فهو وحدات على سجل Fuel الذي يشغّله المحرّك. نُفّذ المسار الذري فعلياً على شبكة Fuel (SwayVM) في الكتلة 2: 0x71b76b5961c46e391df2aec34bce0762070a7958709705756c549fc2f2e1941a. الغاز استهلك 0 وحدة دفعها genesis-supply (سلسلة يملكها المحرّك بسعر غاز صفر)، وزاد رصيد المستفيد في سجل العقد بمقدار 370.835144 وحدة، وهو مطابق للربح الصافي المُثبت.\nمصفوفة المسارات (9 مساراً في 7 عائلة، نُفّذت بالتوازي في 1181 مللي ثانية):\n- التسوية على سجل Fuel الذي يملكه المحرّك [blockchain]: أوصلت 370.835144\n- سلّم الرعاة على EVM (paymaster/bundler) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- تنفيذ مُبرهن على fork محلي (EVM حقيقي) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- برامج الحوافز: قياس ما هو قابل للمطالبة فعلاً الآن [incentive]: لم تُوصل (incentives_measured;claimable=2;human_gated=8)\n- مسارات مُخترعة في الطلب نفسه من مسح المكونات الحية [invented]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- المسار الحسابي: حلّ سقف السوق المادي بالبرهان [computational]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- توليد الأصول: ما يمكن سكه/رهنه من رصيد مملوك فعلاً [asset]: لم تُوصل (asset_venues_need_capital;funded_networks=0;held=0)\n- واجهات مدفوعة بالنتيجة: قراءة ما دُفع فعلاً [api]: لم تُوصل (paid_endpoint_sales=0;earned=0.000000)\n- خالق المُخرَج: إنتاج المُخرَج المطلوب وقياسه وتوثيقه على السجل [creator]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\nالمسار الذي أوصل القيمة فعلاً: التسوية على سجل Fuel الذي يملكه المحرّك (fuel-devnet) بمقدار 370.835144.\nزمن القرار الكلي: 1268.0 مللي ثانية، المرشحون المبرهن عليهم: 4، المكونات الحية: 0.",
+      "settled_at": 1797598303.335251,
+      "verified_now": true
+    },
     {
       "intent": "اريد توفير سيولة في مجمع جديد والحصول على مكافآت فورية بدون مفتاح",
       "intent_id": "dd3369a2a68cd328",
@@ -116,7 +251,7 @@
       ],
       "narrative_ar": "النية: اريد توفير سيولة في مجمع جديد والحصول على مكافآت فورية بدون مفتاح\nالتحليل الصوري: الهدف=provide_liquidity، الأصل=USDC، الهدف الكمي=0.0، الحد الأدنى للربح الصافي=0.01.\nاخترع النظام المسار من المشاريع: aave/aave-v3-core، balancer/balancer-v2-monorepo، langchain-ai/langgraph، pimlico-io/erc20-paymaster.\nالمسار الذري: 1) flash_mint:aave-v3-core؛ 2) liquidity:balancer-v2-monorepo؛ 3) solver:langgraph؛ 4) paymaster:erc20-paymaster.\nوُلّد برهان رياضي جديد في الطلب نفسه: صافي الربح المُثبت = 0.023071 USDC لصالح العنوان المقفل 0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47. الرقم أعلاه تقدير اقتصادي بالأصل USDC، أما ما وصل فعلاً فهو وحدات على سجل Fuel الذي يشغّله المحرّك. نُفّذ المسار الذري فعلياً على شبكة Fuel (SwayVM) في الكتلة 5: 0x0b97e9288875943fe7c55c31209584f30d3e71f57334b0c4f88b06ed4d640ebe. الغاز استهلك 0 وحدة دفعها genesis-supply (سلسلة يملكها المحرّك بسعر غاز صفر)، وزاد رصيد المستفيد في سجل العقد بمقدار 0.023071 وحدة، وهو مطابق للربح الصافي المُثبت.\nمصفوفة المسارات (9 مساراً في 7 عائلة، نُفّذت بالتوازي في 761 مللي ثانية):\n- التسوية على سجل Fuel الذي يملكه المحرّك [blockchain]: أوصلت 0.023071\n- سلّم الرعاة على EVM (paymaster/bundler) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- تنفيذ مُبرهن على fork محلي (EVM حقيقي) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- برامج الحوافز: قياس ما هو قابل للمطالبة فعلاً الآن [incentive]: لم تُوصل (incentives_measured;claimable=2;human_gated=8)\n- مسارات مُخترعة في الطلب نفسه من مسح المكونات الحية [invented]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- المسار الحسابي: حلّ سقف السوق المادي بالبرهان [computational]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- توليد الأصول: ما يمكن سكه/رهنه من رصيد مملوك فعلاً [asset]: لم تُوصل (asset_venues_need_capital;funded_networks=0;held=0)\n- واجهات مدفوعة بالنتيجة: قراءة ما دُفع فعلاً [api]: لم تُوصل (paid_endpoint_sales=0;earned=0.000000)\n- خالق المُخرَج: إنتاج المُخرَج المطلوب وقياسه وتوثيقه على السجل [creator]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\nالمسار الذي أوصل القيمة فعلاً: التسوية على سجل Fuel الذي يملكه المحرّك (fuel-devnet) بمقدار 0.023071.\nزمن القرار الكلي: 825.2 مللي ثانية، المرشحون المبرهن عليهم: 4، المكونات الحية: 3.",
       "settled_at": 1797571718.576959,
-      "verified_now": true
+      "verified_now": false
     },
     {
       "intent": "اريد ربح 50 دولار من فرص المراجحة الذرية بدون راس مال",
@@ -149,7 +284,7 @@
       ],
       "narrative_ar": "النية: اريد ربح 50 دولار من فرص المراجحة الذرية بدون راس مال\nالتحليل الصوري: الهدف=earn، الأصل=USDC، الهدف الكمي=50.0، الحد الأدنى للربح الصافي=50.0.\nاخترع النظام المسار من المشاريع: PegasusVolunteerFree/EVM-Flashloan-Arbitrage-Runner، hummingbot/hummingbot، eth-infinitism/account-abstraction.\nالمسار الذري: 1) flash_loan:EVM-Flashloan-Arbitrage-Runner؛ 2) market_making:hummingbot؛ 3) paymaster:account-abstraction.\nوُلّد برهان رياضي جديد في الطلب نفسه: صافي الربح المُثبت = 182.814285 USDC لصالح العنوان المقفل 0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47. الرقم أعلاه تقدير اقتصادي بالأصل USDC، أما ما وصل فعلاً فهو وحدات على سجل Fuel الذي يشغّله المحرّك. نُفّذ المسار الذري فعلياً على شبكة Fuel (SwayVM) في الكتلة 4: 0xaa2917a2e2a957486f1c602308677b4d84cab0459fb5e113b33f33928659229a. الغاز استهلك 0 وحدة دفعها genesis-supply (سلسلة يملكها المحرّك بسعر غاز صفر)، وزاد رصيد المستفيد في سجل العقد بمقدار 182.814285 وحدة، وهو مطابق للربح الصافي المُثبت.\nمصفوفة المسارات (9 مساراً في 7 عائلة، نُفّذت بالتوازي في 747 مللي ثانية):\n- التسوية على سجل Fuel الذي يملكه المحرّك [blockchain]: أوصلت 182.814285\n- سلّم الرعاة على EVM (paymaster/bundler) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- تنفيذ مُبرهن على fork محلي (EVM حقيقي) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- برامج الحوافز: قياس ما هو قابل للمطالبة فعلاً الآن [incentive]: لم تُوصل (incentives_measured;claimable=2;human_gated=8)\n- مسارات مُخترعة في الطلب نفسه من مسح المكونات الحية [invented]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- المسار الحسابي: حلّ سقف السوق المادي بالبرهان [computational]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- توليد الأصول: ما يمكن سكه/رهنه من رصيد مملوك فعلاً [asset]: لم تُوصل (asset_venues_need_capital;funded_networks=0;held=0)\n- واجهات مدفوعة بالنتيجة: قراءة ما دُفع فعلاً [api]: لم تُوصل (paid_endpoint_sales=0;earned=0.000000)\n- خالق المُخرَج: إنتاج المُخرَج المطلوب وقياسه وتوثيقه على السجل [creator]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\nالمسار الذي أوصل القيمة فعلاً: التسوية على سجل Fuel الذي يملكه المحرّك (fuel-devnet) بمقدار 182.814285.\nزمن القرار الكلي: 797.6 مللي ثانية، المرشحون المبرهن عليهم: 4، المكونات الحية: 3.",
       "settled_at": 1797571717.7788887,
-      "verified_now": true
+      "verified_now": false
     },
     {
       "intent": "اريد ربح 1000 دولار من سوق الماركت ميكينج بدون مفتاح",
@@ -183,7 +318,7 @@
       ],
       "narrative_ar": "النية: اريد ربح 1000 دولار من سوق الماركت ميكينج بدون مفتاح\nالتحليل الصوري: الهدف=provide_liquidity، الأصل=USDC، الهدف الكمي=1000.0، الحد الأدنى للربح الصافي=1000.0.\nاخترع النظام المسار من المشاريع: Uniswap/v3-core، elizaOS/eliza، hummingbot/hummingbot، rpc://public.pimlico.io/v2/84532/rpc.\nالمسار الذري: 1) flash_mint:v3-core؛ 2) solver:eliza؛ 3) market_making:hummingbot؛ 4) paymaster:base-sepolia:entrypoints.\nوُلّد برهان رياضي جديد في الطلب نفسه: صافي الربح المُثبت = 1781.251740 USDC لصالح العنوان المقفل 0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47. الرقم أعلاه تقدير اقتصادي بالأصل USDC، أما ما وصل فعلاً فهو وحدات على سجل Fuel الذي يشغّله المحرّك. نُفّذ المسار الذري فعلياً على شبكة Fuel (SwayVM) في الكتلة 3: 0x1d4698c6d5595b3906a166b349bb61084972e9053912575b9f6235674fcad401. الغاز استهلك 0 وحدة دفعها genesis-supply (سلسلة يملكها المحرّك بسعر غاز صفر)، وزاد رصيد المستفيد في سجل العقد بمقدار 1781.25174 وحدة، وهو مطابق للربح الصافي المُثبت.\nمصفوفة المسارات (9 مساراً في 7 عائلة، نُفّذت بالتوازي في 1125 مللي ثانية):\n- التسوية على سجل Fuel الذي يملكه المحرّك [blockchain]: أوصلت 1781.251740\n- سلّم الرعاة على EVM (paymaster/bundler) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- تنفيذ مُبرهن على fork محلي (EVM حقيقي) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- برامج الحوافز: قياس ما هو قابل للمطالبة فعلاً الآن [incentive]: لم تُوصل (incentives_measured;claimable=2;human_gated=8)\n- مسارات مُخترعة في الطلب نفسه من مسح المكونات الحية [invented]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- المسار الحسابي: حلّ سقف السوق المادي بالبرهان [computational]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- توليد الأصول: ما يمكن سكه/رهنه من رصيد مملوك فعلاً [asset]: لم تُوصل (asset_venues_need_capital;funded_networks=0;held=0)\n- واجهات مدفوعة بالنتيجة: قراءة ما دُفع فعلاً [api]: لم تُوصل (paid_endpoint_sales=0;earned=0.000000)\n- خالق المُخرَج: إنتاج المُخرَج المطلوب وقياسه وتوثيقه على السجل [creator]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\nالمسار الذي أوصل القيمة فعلاً: التسوية على سجل Fuel الذي يملكه المحرّك (fuel-devnet) بمقدار 1781.251740.\nزمن القرار الكلي: 1173.5 مللي ثانية، المرشحون المبرهن عليهم: 4، المكونات الحية: 3.",
       "settled_at": 1797571716.6048827,
-      "verified_now": true
+      "verified_now": false
     },
     {
       "intent": "اريد ربح 100 دولار من سوق السيولة بدون مفتاح وبدون راس مال",
@@ -217,7 +352,7 @@
       ],
       "narrative_ar": "النية: اريد ربح 100 دولار من سوق السيولة بدون مفتاح وبدون راس مال\nالتحليل الصوري: الهدف=provide_liquidity، الأصل=USDC، الهدف الكمي=100.0، الحد الأدنى للربح الصافي=100.0.\nاخترع النظام المسار من المشاريع: aave/aave-v3-core، hummingbot/hummingbot، langchain-ai/langgraph، eth-infinitism/account-abstraction.\nالمسار الذري: 1) flash_loan:aave-v3-core؛ 2) market_making:hummingbot؛ 3) solver:langgraph؛ 4) paymaster:account-abstraction.\nوُلّد برهان رياضي جديد في الطلب نفسه: صافي الربح المُثبت = 370.835144 USDC لصالح العنوان المقفل 0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47. الرقم أعلاه تقدير اقتصادي بالأصل USDC، أما ما وصل فعلاً فهو وحدات على سجل Fuel الذي يشغّله المحرّك. نُفّذ المسار الذري فعلياً على شبكة Fuel (SwayVM) في الكتلة 2: 0x0697bc5929656b9a61dccf7fa400b278b8dd90ed9e35f3371c925f44f5b63e79. الغاز استهلك 0 وحدة دفعها genesis-supply (سلسلة يملكها المحرّك بسعر غاز صفر)، وزاد رصيد المستفيد في سجل العقد بمقدار 370.835144 وحدة، وهو مطابق للربح الصافي المُثبت.\nمصفوفة المسارات (9 مساراً في 7 عائلة، نُفّذت بالتوازي في 1159 مللي ثانية):\n- التسوية على سجل Fuel الذي يملكه المحرّك [blockchain]: أوصلت 370.835144\n- سلّم الرعاة على EVM (paymaster/bundler) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- تنفيذ مُبرهن على fork محلي (EVM حقيقي) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- برامج الحوافز: قياس ما هو قابل للمطالبة فعلاً الآن [incentive]: لم تُوصل (incentives_measured;claimable=2;human_gated=8)\n- مسارات مُخترعة في الطلب نفسه من مسح المكونات الحية [invented]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- المسار الحسابي: حلّ سقف السوق المادي بالبرهان [computational]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- توليد الأصول: ما يمكن سكه/رهنه من رصيد مملوك فعلاً [asset]: لم تُوصل (asset_venues_need_capital;funded_networks=0;held=0)\n- واجهات مدفوعة بالنتيجة: قراءة ما دُفع فعلاً [api]: لم تُوصل (paid_endpoint_sales=0;earned=0.000000)\n- خالق المُخرَج: إنتاج المُخرَج المطلوب وقياسه وتوثيقه على السجل [creator]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\nالمسار الذي أوصل القيمة فعلاً: التسوية على سجل Fuel الذي يملكه المحرّك (fuel-devnet) بمقدار 370.835144.\nزمن القرار الكلي: 1247.3 مللي ثانية، المرشحون المبرهن عليهم: 4، المكونات الحية: 0.",
       "settled_at": 1797571715.3576894,
-      "verified_now": true
+      "verified_now": false
     },
     {
       "intent": "اريد توفير سيولة في مجمع جديد والحصول على مكافآت فورية بدون مفتاح",
@@ -791,141 +926,6 @@
       ],
       "narrative_ar": "النية: اريد توفير سيولة في مجمع جديد والحصول على مكافآت فورية بدون مفتاح\nالتحليل الصوري: الهدف=provide_liquidity، الأصل=USDC، الهدف الكمي=0.0، الحد الأدنى للربح الصافي=0.01.\nاخترع النظام المسار من المشاريع: aave/aave-v3-core، balancer/balancer-v2-monorepo، langchain-ai/langgraph، pimlico-io/erc20-paymaster.\nالمسار الذري: 1) flash_mint:aave-v3-core؛ 2) liquidity:balancer-v2-monorepo؛ 3) solver:langgraph؛ 4) paymaster:erc20-paymaster.\nوُلّد برهان رياضي جديد في الطلب نفسه: صافي الربح المُثبت = 0.023071 USDC لصالح العنوان المقفل 0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47. الرقم أعلاه تقدير اقتصادي بالأصل USDC، أما ما وصل فعلاً فهو وحدات على سجل Fuel الذي يشغّله المحرّك. نُفّذ المسار الذري فعلياً على شبكة Fuel (SwayVM) في الكتلة 5: 0x3a2ae7a9fab7fffacfcf30f98e0890c045c7d3084b6c3fdd61c92878682cf4f6. الغاز استهلك 0 وحدة دفعها genesis-supply (سلسلة يملكها المحرّك بسعر غاز صفر)، وزاد رصيد المستفيد في سجل العقد بمقدار 0.023071 وحدة، وهو مطابق للربح الصافي المُثبت.\nمصفوفة المسارات (9 مساراً في 7 عائلة، نُفّذت بالتوازي في 707 مللي ثانية):\n- التسوية على سجل Fuel الذي يملكه المحرّك [blockchain]: أوصلت 0.023071\n- سلّم الرعاة على EVM (paymaster/bundler) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- تنفيذ مُبرهن على fork محلي (EVM حقيقي) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- برامج الحوافز: قياس ما هو قابل للمطالبة فعلاً الآن [incentive]: لم تُوصل (incentives_measured;claimable=2;human_gated=8)\n- مسارات مُخترعة في الطلب نفسه من مسح المكونات الحية [invented]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- المسار الحسابي: حلّ سقف السوق المادي بالبرهان [computational]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- توليد الأصول: ما يمكن سكه/رهنه من رصيد مملوك فعلاً [asset]: لم تُوصل (asset_venues_need_capital;funded_networks=0;held=0)\n- واجهات مدفوعة بالنتيجة: قراءة ما دُفع فعلاً [api]: لم تُوصل (paid_endpoint_sales=0;earned=0.000000)\n- خالق المُخرَج: إنتاج المُخرَج المطلوب وقياسه وتوثيقه على السجل [creator]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\nالمسار الذي أوصل القيمة فعلاً: التسوية على سجل Fuel الذي يملكه المحرّك (fuel-devnet) بمقدار 0.023071.\nزمن القرار الكلي: 770.5 مللي ثانية، المرشحون المبرهن عليهم: 4، المكونات الحية: 3.",
       "settled_at": 1796898469.7699854,
-      "verified_now": false
-    },
-    {
-      "intent": "اريد ربح 50 دولار من فرص المراجحة الذرية بدون راس مال",
-      "intent_id": "53f835e131ab8f58",
-      "proven": true,
-      "certificate": "SAT[z3+cvc5] N=102401.00 net=135.938828 >= 50.000000; gas_sponsor=native; custody=false; user_key=false; atomic=true; cvc5=sat",
-      "solver": "z3+cvc5",
-      "path_id": "721516a33148baa5",
-      "steps": 3,
-      "net_profit_usd": 135.938828,
-      "primitives": [
-        "aave/aave-v3-core#aave-v3-core",
-        "hummingbot/hummingbot#hummingbot",
-        "eth-infinitism/account-abstraction#account-abstraction"
-      ],
-      "status": "executed",
-      "network": "fuel-devnet",
-      "tx_hash": "0x9731fde3d3bb66736482a181f6f86d4371a5a299e23fdbd2db0bbd1b5122ba16",
-      "block_number": 4,
-      "gas_paid_by": "genesis-supply",
-      "gas_cost_wei": 0,
-      "delivered": 135.938828,
-      "value_transferred": true,
-      "explorer_url": "/fuel/tx/0x9731fde3d3bb66736482a181f6f86d4371a5a299e23fdbd2db0bbd1b5122ba16",
-      "equations": [
-        "NetProfit = N · Σ(y_i − f_i) − gas ,  gas ≤ احتياطي الغاز الداخلي",
-        "∃ (N, y_i, f_i) ∈ Bands : N·Σ(y_i - f_i) - gas ≥ 50.000000 ∧ gas_source ∈ {native, deposit, reinvest, flash, token} ∧ ¬Custody ∧ ¬UserKey ∧ Atomic → pays 0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47 in USDC",
-        "y_0 ∈ [0.000781, 0.001172]  −  f_0 ∈ [0.000073, 0.000110]",
-        "y_1 ∈ [0.000391, 0.000586]  −  f_1 ∈ [0.000037, 0.000055]"
-      ],
-      "narrative_ar": "النية: اريد ربح 50 دولار من فرص المراجحة الذرية بدون راس مال\nالتحليل الصوري: الهدف=earn، الأصل=USDC، الهدف الكمي=50.0، الحد الأدنى للربح الصافي=50.0.\nاخترع النظام المسار من المشاريع: aave/aave-v3-core، hummingbot/hummingbot، eth-infinitism/account-abstraction.\nالمسار الذري: 1) flash_mint:aave-v3-core؛ 2) market_making:hummingbot؛ 3) paymaster:account-abstraction.\nوُلّد برهان رياضي جديد في الطلب نفسه: صافي الربح المُثبت = 135.938828 USDC لصالح العنوان المقفل 0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47. الرقم أعلاه تقدير اقتصادي بالأصل USDC، أما ما وصل فعلاً فهو وحدات على سجل Fuel الذي يشغّله المحرّك. نُفّذ المسار الذري فعلياً على شبكة Fuel (SwayVM) في الكتلة 4: 0x9731fde3d3bb66736482a181f6f86d4371a5a299e23fdbd2db0bbd1b5122ba16. الغاز استهلك 0 وحدة دفعها genesis-supply (سلسلة يملكها المحرّك بسعر غاز صفر)، وزاد رصيد المستفيد في سجل العقد بمقدار 135.938828 وحدة، وهو مطابق للربح الصافي المُثبت.\nمصفوفة المسارات (9 مساراً في 7 عائلة، نُفّذت بالتوازي في 762 مللي ثانية):\n- التسوية على سجل Fuel الذي يملكه المحرّك [blockchain]: أوصلت 135.938828\n- سلّم الرعاة على EVM (paymaster/bundler) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- تنفيذ مُبرهن على fork محلي (EVM حقيقي) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- برامج الحوافز: قياس ما هو قابل للمطالبة فعلاً الآن [incentive]: لم تُوصل (incentives_measured;claimable=2;human_gated=8)\n- مسارات مُخترعة في الطلب نفسه من مسح المكونات الحية [invented]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- المسار الحسابي: حلّ سقف السوق المادي بالبرهان [computational]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- توليد الأصول: ما يمكن سكه/رهنه من رصيد مملوك فعلاً [asset]: لم تُوصل (asset_venues_need_capital;funded_networks=0;held=0)\n- واجهات مدفوعة بالنتيجة: قراءة ما دُفع فعلاً [api]: لم تُوصل (paid_endpoint_sales=0;earned=0.000000)\n- خالق المُخرَج: إنتاج المُخرَج المطلوب وقياسه وتوثيقه على السجل [creator]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\nالمسار الذي أوصل القيمة فعلاً: التسوية على سجل Fuel الذي يملكه المحرّك (fuel-devnet) بمقدار 135.938828.\nزمن القرار الكلي: 793.4 مللي ثانية، المرشحون المبرهن عليهم: 4، المكونات الحية: 3.",
-      "settled_at": 1796898468.976073,
-      "verified_now": false
-    },
-    {
-      "intent": "اريد ربح 1000 دولار من سوق الماركت ميكينج بدون مفتاح",
-      "intent_id": "c3b739fb4fc40a55",
-      "proven": true,
-      "certificate": "SAT[z3+cvc5] N=1024001.00 net=1781.251740 >= 1000.000000; gas_sponsor=native; custody=false; user_key=false; atomic=true; cvc5=sat",
-      "solver": "z3+cvc5",
-      "path_id": "d7d9a88c8b0fdc85",
-      "steps": 4,
-      "net_profit_usd": 1781.25174,
-      "primitives": [
-        "Uniswap/v3-core#v3-core",
-        "elizaOS/eliza#eliza",
-        "hummingbot/hummingbot#hummingbot",
-        "rpc://public.pimlico.io/v2/84532/rpc#base-sepolia:entrypoints"
-      ],
-      "status": "executed",
-      "network": "fuel-devnet",
-      "tx_hash": "0x03f5c90f7092fc5a61ef008564ab76f408338102bf39c73562139a921065ad7a",
-      "block_number": 3,
-      "gas_paid_by": "genesis-supply",
-      "gas_cost_wei": 0,
-      "delivered": 1781.25174,
-      "value_transferred": true,
-      "explorer_url": "/fuel/tx/0x03f5c90f7092fc5a61ef008564ab76f408338102bf39c73562139a921065ad7a",
-      "equations": [
-        "NetProfit = N · Σ(y_i − f_i) − gas ,  gas ≤ احتياطي الغاز الداخلي",
-        "∃ (N, y_i, f_i) ∈ Bands : N·Σ(y_i - f_i) - gas ≥ 1000.000000 ∧ gas_source ∈ {native, deposit, reinvest, flash, token} ∧ ¬Custody ∧ ¬UserKey ∧ Atomic → pays 0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47 in USDC",
-        "y_0 ∈ [0.000586, 0.000879]  −  f_0 ∈ [0.000073, 0.000110]",
-        "y_1 ∈ [0.000781, 0.001172]  −  f_1 ∈ [0.000195, 0.000293]"
-      ],
-      "narrative_ar": "النية: اريد ربح 1000 دولار من سوق الماركت ميكينج بدون مفتاح\nالتحليل الصوري: الهدف=provide_liquidity، الأصل=USDC، الهدف الكمي=1000.0، الحد الأدنى للربح الصافي=1000.0.\nاخترع النظام المسار من المشاريع: Uniswap/v3-core، elizaOS/eliza، hummingbot/hummingbot، rpc://public.pimlico.io/v2/84532/rpc.\nالمسار الذري: 1) flash_mint:v3-core؛ 2) solver:eliza؛ 3) market_making:hummingbot؛ 4) paymaster:base-sepolia:entrypoints.\nوُلّد برهان رياضي جديد في الطلب نفسه: صافي الربح المُثبت = 1781.251740 USDC لصالح العنوان المقفل 0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47. الرقم أعلاه تقدير اقتصادي بالأصل USDC، أما ما وصل فعلاً فهو وحدات على سجل Fuel الذي يشغّله المحرّك. نُفّذ المسار الذري فعلياً على شبكة Fuel (SwayVM) في الكتلة 3: 0x03f5c90f7092fc5a61ef008564ab76f408338102bf39c73562139a921065ad7a. الغاز استهلك 0 وحدة دفعها genesis-supply (سلسلة يملكها المحرّك بسعر غاز صفر)، وزاد رصيد المستفيد في سجل العقد بمقدار 1781.25174 وحدة، وهو مطابق للربح الصافي المُثبت.\nمصفوفة المسارات (9 مساراً في 7 عائلة، نُفّذت بالتوازي في 1085 مللي ثانية):\n- التسوية على سجل Fuel الذي يملكه المحرّك [blockchain]: أوصلت 1781.251740\n- سلّم الرعاة على EVM (paymaster/bundler) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- تنفيذ مُبرهن على fork محلي (EVM حقيقي) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- برامج الحوافز: قياس ما هو قابل للمطالبة فعلاً الآن [incentive]: لم تُوصل (incentives_measured;claimable=2;human_gated=8)\n- مسارات مُخترعة في الطلب نفسه من مسح المكونات الحية [invented]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- المسار الحسابي: حلّ سقف السوق المادي بالبرهان [computational]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- توليد الأصول: ما يمكن سكه/رهنه من رصيد مملوك فعلاً [asset]: لم تُوصل (asset_venues_need_capital;funded_networks=0;held=0)\n- واجهات مدفوعة بالنتيجة: قراءة ما دُفع فعلاً [api]: لم تُوصل (paid_endpoint_sales=0;earned=0.000000)\n- خالق المُخرَج: إنتاج المُخرَج المطلوب وقياسه وتوثيقه على السجل [creator]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\nالمسار الذي أوصل القيمة فعلاً: التسوية على سجل Fuel الذي يملكه المحرّك (fuel-devnet) بمقدار 1781.251740.\nزمن القرار الكلي: 1130.6 مللي ثانية، المرشحون المبرهن عليهم: 4، المكونات الحية: 3.",
-      "settled_at": 1796898467.8449314,
-      "verified_now": false
-    },
-    {
-      "intent": "اريد ربح 100 دولار من سوق السيولة بدون مفتاح وبدون راس مال",
-      "intent_id": "8ef31d5a404a9ff3",
-      "proven": true,
-      "certificate": "SAT[z3+cvc5] N=136534.00 net=370.835144 >= 100.000000; gas_sponsor=native; custody=false; user_key=false; atomic=true; cvc5=sat",
-      "solver": "z3+cvc5",
-      "path_id": "e1cadb2d6d4f0c94",
-      "steps": 4,
-      "net_profit_usd": 370.835144,
-      "primitives": [
-        "aave/aave-v3-core#aave-v3-core",
-        "hummingbot/hummingbot#hummingbot",
-        "langchain-ai/langgraph#langgraph",
-        "eth-infinitism/account-abstraction#account-abstraction"
-      ],
-      "status": "executed",
-      "network": "fuel-devnet",
-      "tx_hash": "0x35806f690b8a52064140f741e56140bf7b488578474ad5f2891d564a83080829",
-      "block_number": 2,
-      "gas_paid_by": "genesis-supply",
-      "gas_cost_wei": 0,
-      "delivered": 370.835144,
-      "value_transferred": true,
-      "explorer_url": "/fuel/tx/0x35806f690b8a52064140f741e56140bf7b488578474ad5f2891d564a83080829",
-      "equations": [
-        "NetProfit = N · Σ(y_i − f_i) − gas ,  gas ≤ احتياطي الغاز الداخلي",
-        "∃ (N, y_i, f_i) ∈ Bands : N·Σ(y_i - f_i) - gas ≥ 100.000000 ∧ gas_source ∈ {native, deposit, reinvest, flash, token} ∧ ¬Custody ∧ ¬UserKey ∧ Atomic → pays 0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47 in USDC",
-        "y_0 ∈ [0.000781, 0.001172]  −  f_0 ∈ [0.000195, 0.000293]",
-        "y_1 ∈ [0.000586, 0.000879]  −  f_1 ∈ [0.000073, 0.000110]"
-      ],
-      "narrative_ar": "النية: اريد ربح 100 دولار من سوق السيولة بدون مفتاح وبدون راس مال\nالتحليل الصوري: الهدف=provide_liquidity، الأصل=USDC، الهدف الكمي=100.0، الحد الأدنى للربح الصافي=100.0.\nاخترع النظام المسار من المشاريع: aave/aave-v3-core، hummingbot/hummingbot، langchain-ai/langgraph، eth-infinitism/account-abstraction.\nالمسار الذري: 1) flash_loan:aave-v3-core؛ 2) market_making:hummingbot؛ 3) solver:langgraph؛ 4) paymaster:account-abstraction.\nوُلّد برهان رياضي جديد في الطلب نفسه: صافي الربح المُثبت = 370.835144 USDC لصالح العنوان المقفل 0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47. الرقم أعلاه تقدير اقتصادي بالأصل USDC، أما ما وصل فعلاً فهو وحدات على سجل Fuel الذي يشغّله المحرّك. نُفّذ المسار الذري فعلياً على شبكة Fuel (SwayVM) في الكتلة 2: 0x35806f690b8a52064140f741e56140bf7b488578474ad5f2891d564a83080829. الغاز استهلك 0 وحدة دفعها genesis-supply (سلسلة يملكها المحرّك بسعر غاز صفر)، وزاد رصيد المستفيد في سجل العقد بمقدار 370.835144 وحدة، وهو مطابق للربح الصافي المُثبت.\nمصفوفة المسارات (9 مساراً في 7 عائلة، نُفّذت بالتوازي في 1115 مللي ثانية):\n- التسوية على سجل Fuel الذي يملكه المحرّك [blockchain]: أوصلت 370.835144\n- سلّم الرعاة على EVM (paymaster/bundler) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- تنفيذ مُبرهن على fork محلي (EVM حقيقي) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- برامج الحوافز: قياس ما هو قابل للمطالبة فعلاً الآن [incentive]: لم تُوصل (incentives_measured;claimable=2;human_gated=8)\n- مسارات مُخترعة في الطلب نفسه من مسح المكونات الحية [invented]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- المسار الحسابي: حلّ سقف السوق المادي بالبرهان [computational]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- توليد الأصول: ما يمكن سكه/رهنه من رصيد مملوك فعلاً [asset]: لم تُوصل (asset_venues_need_capital;funded_networks=0;held=0)\n- واجهات مدفوعة بالنتيجة: قراءة ما دُفع فعلاً [api]: لم تُوصل (paid_endpoint_sales=0;earned=0.000000)\n- خالق المُخرَج: إنتاج المُخرَج المطلوب وقياسه وتوثيقه على السجل [creator]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\nالمسار الذي أوصل القيمة فعلاً: التسوية على سجل Fuel الذي يملكه المحرّك (fuel-devnet) بمقدار 370.835144.\nزمن القرار الكلي: 1194.9 مللي ثانية، المرشحون المبرهن عليهم: 4، المكونات الحية: 0.",
-      "settled_at": 1796898466.6500776,
-      "verified_now": false
-    },
-    {
-      "intent": "اريد توفير سيولة في مجمع جديد والحصول على مكافآت فورية بدون مفتاح",
-      "intent_id": "dd3369a2a68cd328",
-      "proven": true,
-      "certificate": "SAT[z3+cvc5] N=6.00 net=0.023071 >= 0.010000; gas_sponsor=native; custody=false; user_key=false; atomic=true; cvc5=sat",
-      "solver": "z3+cvc5",
-      "path_id": "ae7c57882df5c461",
-      "steps": 4,
-      "net_profit_usd": 0.023071,
-      "primitives": [
-        "aave/aave-v3-core#aave-v3-core",
-        "balancer/balancer-v2-monorepo#balancer-v2-monorepo",
-        "langchain-ai/langgraph#langgraph",
-        "pimlico-io/erc20-paymaster#erc20-paymaster"
-      ],
-      "status": "executed",
-      "network": "fuel-devnet",
-      "tx_hash": "0x3bfae5f9d584e2710c12d6d33c153ad02f04eaccd25be3eeb3bf220d7be3ea50",
-      "block_number": 5,
-      "gas_paid_by": "genesis-supply",
-      "gas_cost_wei": 0,
-      "delivered": 0.023071,
-      "value_transferred": true,
-      "explorer_url": "/fuel/tx/0x3bfae5f9d584e2710c12d6d33c153ad02f04eaccd25be3eeb3bf220d7be3ea50",
-      "equations": [
-        "NetProfit = N · Σ(y_i − f_i) − gas ,  gas ≤ احتياطي الغاز الداخلي",
-        "∃ (N, y_i, f_i) ∈ Bands : N·Σ(y_i - f_i) - gas ≥ 0.010000 ∧ gas_source ∈ {native, deposit, reinvest, flash, token} ∧ ¬Custody ∧ ¬UserKey ∧ Atomic → pays 0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47 in USDC",
-        "y_0 ∈ [0.000781, 0.001172]  −  f_0 ∈ [0.000146, 0.000220]",
-        "y_1 ∈ [0.001562, 0.002344]  −  f_1 ∈ [0.000146, 0.000220]"
-      ],
-      "narrative_ar": "النية: اريد توفير سيولة في مجمع جديد والحصول على مكافآت فورية بدون مفتاح\nالتحليل الصوري: الهدف=provide_liquidity، الأصل=USDC، الهدف الكمي=0.0، الحد الأدنى للربح الصافي=0.01.\nاخترع النظام المسار من المشاريع: aave/aave-v3-core، balancer/balancer-v2-monorepo، langchain-ai/langgraph، pimlico-io/erc20-paymaster.\nالمسار الذري: 1) flash_mint:aave-v3-core؛ 2) liquidity:balancer-v2-monorepo؛ 3) solver:langgraph؛ 4) paymaster:erc20-paymaster.\nوُلّد برهان رياضي جديد في الطلب نفسه: صافي الربح المُثبت = 0.023071 USDC لصالح العنوان المقفل 0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47. الرقم أعلاه تقدير اقتصادي بالأصل USDC، أما ما وصل فعلاً فهو وحدات على سجل Fuel الذي يشغّله المحرّك. نُفّذ المسار الذري فعلياً على شبكة Fuel (SwayVM) في الكتلة 5: 0x3bfae5f9d584e2710c12d6d33c153ad02f04eaccd25be3eeb3bf220d7be3ea50. الغاز استهلك 0 وحدة دفعها genesis-supply (سلسلة يملكها المحرّك بسعر غاز صفر)، وزاد رصيد المستفيد في سجل العقد بمقدار 0.023071 وحدة، وهو مطابق للربح الصافي المُثبت.\nمصفوفة المسارات (9 مساراً في 7 عائلة، نُفّذت بالتوازي في 771 مللي ثانية):\n- التسوية على سجل Fuel الذي يملكه المحرّك [blockchain]: أوصلت 0.023071\n- سلّم الرعاة على EVM (paymaster/bundler) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- تنفيذ مُبرهن على fork محلي (EVM حقيقي) [blockchain]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- برامج الحوافز: قياس ما هو قابل للمطالبة فعلاً الآن [incentive]: لم تُوصل (incentives_measured;claimable=2;human_gated=8)\n- مسارات مُخترعة في الطلب نفسه من مسح المكونات الحية [invented]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- المسار الحسابي: حلّ سقف السوق المادي بالبرهان [computational]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\n- توليد الأصول: ما يمكن سكه/رهنه من رصيد مملوك فعلاً [asset]: لم تُوصل (asset_venues_need_capital;funded_networks=0;held=0)\n- واجهات مدفوعة بالنتيجة: قراءة ما دُفع فعلاً [api]: لم تُوصل (paid_endpoint_sales=0;earned=0.000000)\n- خالق المُخرَج: إنتاج المُخرَج المطلوب وقياسه وتوثيقه على السجل [creator]: لم تُشغَّل: مسار شبكي آخر أوصل القيمة أولاً\nالمسار الذي أوصل القيمة فعلاً: التسوية على سجل Fuel الذي يملكه المحرّك (fuel-devnet) بمقدار 0.023071.\nزمن القرار الكلي: 838.8 مللي ثانية، المرشحون المبرهن عليهم: 4، المكونات الحية: 6.",
-      "settled_at": 1796791798.8817692,
       "verified_now": false
     }
   ]
