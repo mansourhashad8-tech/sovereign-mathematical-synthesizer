@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "live_probe": false,
-  "checked_at": "2027-01-01T23:42:56Z",
+  "checked_at": "2027-01-02T06:26:20Z",
   "engine": "sovereign-synthesizer",
   "version": "2.0.0",
   "network": "fuel-devnet",
